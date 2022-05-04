@@ -27,9 +27,6 @@ This library provides the `Client` class, which allow to send SMS messages to yo
 use FreeMobile\Client;
 use Psr\Http\Client\ClientExceptionInterface;
 
-/**
- * Sends an SMS notification.
- */
 try {
   $client = new Client(account: "your account identifier", apiKey: "your API key");
   // For example: new Client("12345678", "a9BkVohJun4MAf")
@@ -43,6 +40,12 @@ catch (ClientExceptionInterface $e) {
 }
 ```
 
+The `Client->sendMessage()` method throws a `Psr\Http\Client\RequestExceptionInterface` if the submitted credentials are invalid.
+It throws a `Psr\Http\Client\NetworkExceptionInterface` if any error occurred while sending the message.
+
+> The text of the messages will be automatically truncated to **160** characters: you can't send multipart messages using this library.
+
 ## See also
+- [API reference](https://cedx.github.io/free-mobile.php)
 - [Packagist package](https://packagist.org/packages/cedx/free-mobile)
-- [Code coverage](https://coveralls.io/bitbucket/cedx/free-mobile.php/)
+- [Code coverage](https://app.codecov.io/gh/cedx/free-mobile.php)
