@@ -40,7 +40,7 @@ catch (ClientExceptionInterface $e) {
 }
 ```
 
-The `Client->sendMessage()` method throws a `Psr\Http\Client\ClientExceptionInterface` if any error occurred while sending the message.
+The `Client->sendMessage()` method throws a `Psr\Http\Client\RequestExceptionInterface` if any error occurred while sending the message.
 
 > The text of the messages will be automatically truncated to **160** characters: you can't send multipart messages using this library.
 
