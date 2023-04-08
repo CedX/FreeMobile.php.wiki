@@ -44,6 +44,6 @@ The `Client->sendMessage()` method throws a `Psr\Http\Client\ClientExceptionInte
 > The text of the messages will be automatically truncated to **160** characters: you can't send multipart messages using this library.
 
 ## See also
-- [API reference](https://cedx.github.io/free-mobile.php)
+- [API reference](https://docs.belin.io/free-mobile.php)
 - [Packagist package](https://packagist.org/packages/cedx/free-mobile)
 - [Code coverage](https://app.codecov.io/gh/cedx/free-mobile.php)
