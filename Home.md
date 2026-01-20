@@ -26,7 +26,7 @@ For detailed instructions, see the [installation guide](Installation).
 This library provides the `Client` class, which allow to send SMS messages to your mobile phone by using the `sendMessage()` method:
 
 ```php
-use freemobile\Client;
+use Belin\FreeMobile\Client;
 
 try {
   $client = new Client(account: "your account identifier", apiKey: "your API key");
